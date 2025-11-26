@@ -1,0 +1,74 @@
+.hero {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 2rem;
+    background-color: var(--bg-color);
+
+    .content {
+        text-align: center;
+        max-width: 800px;
+
+        h2 {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        h1 {
+            font-size: 4rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            line-height: 1.1;
+        }
+
+        p {
+            font-size: 1.2rem;
+            color: var(--text-color-muted);
+            margin-bottom: 2rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+
+            a {
+                padding: 0.8rem 2rem;
+                border-radius: 30px;
+                font-weight: 600;
+                text-transform: uppercase;
+                font-size: 0.9rem;
+                transition: all 0.3s ease;
+
+                &.btnPrimary {
+                    background-color: var(--primary-color);
+                    color: #fff;
+                    border: 2px solid var(--primary-color);
+
+                    &:hover {
+                        background-color: transparent;
+                        color: var(--primary-color);
+                    }
+                }
+
+                &.btnSecondary {
+                    background-color: transparent;
+                    color: #fff;
+                    border: 2px solid #fff;
+
+                    &:hover {
+                        background-color: #fff;
+                        color: #000;
+                    }
+                }
+            }
+        }
+    }
+}

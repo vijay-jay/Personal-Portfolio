@@ -1,0 +1,83 @@
+.services {
+    padding: 100px 2rem;
+    background-color: var(--bg-color);
+
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+
+        .header {
+            text-align: center;
+            margin-bottom: 4rem;
+
+            h2 {
+                font-size: 2.5rem;
+                margin-bottom: 1rem;
+                position: relative;
+                display: inline-block;
+
+                &::after {
+                    content: '';
+                    position: absolute;
+                    bottom: -10px;
+                    left: 50%;
+                    transform: translateX(-50%);
+                    width: 50px;
+                    height: 3px;
+                    background-color: var(--primary-color);
+                }
+            }
+
+            p {
+                color: var(--text-color-muted);
+            }
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+
+            .card {
+                background-color: var(--bg-color-light);
+                padding: 2rem;
+                border-radius: 10px;
+                text-align: center;
+                transition: transform 0.3s ease;
+
+                &:hover {
+                    transform: translateY(-10px);
+
+                    .icon {
+                        background-color: var(--primary-color);
+                        color: #fff;
+                    }
+                }
+
+                .icon {
+                    width: 70px;
+                    height: 70px;
+                    background-color: #252525;
+                    border-radius: 50%;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    margin: 0 auto 1.5rem;
+                    font-size: 1.5rem;
+                    color: var(--primary-color);
+                    transition: all 0.3s ease;
+                }
+
+                h3 {
+                    font-size: 1.2rem;
+                    margin-bottom: 1rem;
+                }
+
+                p {
+                    color: var(--text-color-muted);
+                    line-height: 1.6;
+                }
+            }
+        }
+    }
+}
